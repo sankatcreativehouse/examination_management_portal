@@ -138,7 +138,7 @@ The database file emp.sqlite3 is stored beside app.py. The app creates its table
 - Tables: users, courses, examinations, rubrics, slots, bookings, evaluations.
 - No separate JSON API is included; the features use Flask web routes.
 - Bootstrap styling loads from jsDelivr. Core portal workflows are standard server-rendered forms and do not require JavaScript.
-- AI declaration suggestion for the project report: **An AI coding assistant was used to generate the initial application structure, routes, templates, and documentation. I reviewed and practiced the workflows and will explain and modify the submitted code during the demonstration.** Add your own student details and presentation video link to the report.
+
 
 
 Additional implementation notes: Administrators can search people, examinations, slots, and bookings by names or record IDs. Examiners can update their empty slots before booking starts. Evaluations store per-criterion rubric scores and the total. SQLite triggers protect capacity and duplicate-booking constraints even when requests arrive concurrently. The student registration message clearly confirms immediate access.
